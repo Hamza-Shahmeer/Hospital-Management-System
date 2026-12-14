@@ -11,40 +11,62 @@
   <script src="/app.js" defer></script>
 </head>
 <body>
-  <div class="topbar"><div class="container topbar-inner"><span><i class="live-dot"></i> Here to help you take the next step</span><span>Care that puts people first</span></div></div>
-  <header class="header">
+  <div class="contact-bar">
+    <div class="container contact-inner">
+      <div class="contact-details">
+        <a href="tel:03315209637"><span aria-hidden="true">☎</span> 03315209637</a>
+        <a href="mailto:hamzashahmeer2005@gmail.com"><span aria-hidden="true">✉</span> hamzashahmeer2005@gmail.com</a>
+      </div>
+      <div class="social-links" aria-label="Social media">
+        <a href="https://www.facebook.com/hamza.shahmeer.2025" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/shahmeer_xd_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a>
+        <a href="https://www.youtube.com/@hamzashahmeer2005" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+  </div>
+  <header class="header hospital-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#home" aria-label="CarePoint home"><span class="brand-symbol">✚</span><span><b>CarePoint</b><small>MEDICAL CENTRE</small></span></a>
+      <a class="brand" href="#home" aria-label="CarePoint home">
+        <span class="brand-symbol">✚</span>
+        <span><b>CarePoint</b><small>MEDICAL CENTRE · PAKISTAN</small></span>
+      </a>
       <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
-      <nav id="nav" aria-label="Main navigation"><a href="#care">Our care</a><a href="#approach">Our approach</a><a href="#team">Care teams</a><a href="#faq">FAQs</a><a class="nav-button" href="#appointment">Request appointment <b>↗</b></a></nav>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#approach">About us</a><a href="#team">Consultant</a><a href="#care">Services</a><a href="#care">Gallery</a><a href="#appointment">User panel</a><a href="#faq">Career</a><a href="#appointment">Contact</a>
+      </nav>
     </div>
   </header>
+  <div class="announcement-bar"><div class="announcement-track"><span>1. Care with compassion and clarity.</span><span>2. Your health journey starts with a simple step.</span><span>3. Request an appointment with CarePoint.</span></div></div>
 
   <main>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow"><i></i> CARE WITH CLARITY & COMPASSION</span>
-          <h1>Good care starts with <em>feeling heard.</em></h1>
-          <p class="lead">From your first question to your next step, we're here to make healthcare feel clearer, calmer and more human.</p>
-          <div class="hero-actions"><a class="button primary" href="#appointment">Request an appointment <span>→</span></a><a class="simple-link" href="#care">Explore our services ↗</a></div>
-          <div class="reassurance"><span>✳</span><p><b>A little reassurance goes a long way.</b><br>Our care teams are here to help you find your way.</p></div>
-        </div>
-        <div class="hero-visual">
-          <div class="hero-photo"><img src="https://qih.com.pk/images/msg-box/qih_overview.jpg" alt="Quaid-e-Azam International Hospital exterior, used as a visual reference" fetchpriority="high"><div class="photo-overlay"></div><div class="photo-caption"><i></i><span><b>QIH building reference</b><small>Visual inspiration for this independent demo</small></span></div></div>
-          <div class="float-card card-one"><span>✚</span><p><b>Care, connected</b><small>Teams working together</small></p></div>
-          <div class="float-card card-two"><span>♡</span><p><b>Your next step</b><small>Made easier to understand</small></p></div>
-        </div>
+    <section class="hospital-hero" id="home" aria-label="CarePoint highlights">
+      <div class="hero-slides">
+        <article class="hero-slide active" style="--slide-image:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=2000&q=88')">
+          <div class="slide-shade"></div><div class="slide-title">COMPASSIONATE CARE</div>
+        </article>
+        <article class="hero-slide" style="--slide-image:url('https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=2000&q=88')">
+          <div class="slide-shade"></div><div class="slide-title">ADVANCED MEDICAL SERVICES</div>
+        </article>
+        <article class="hero-slide" style="--slide-image:url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=2000&q=88')">
+          <div class="slide-shade"></div><div class="slide-title">HERE FOR YOUR HEALTH</div>
+        </article>
       </div>
-      <div class="container hero-footer"><span>CARE FOR EVERY CHAPTER</span><i></i><span>LISTEN · GUIDE · SUPPORT</span></div>
+      <button class="slide-arrow previous" type="button" aria-label="Previous slide">‹</button>
+      <button class="slide-arrow next" type="button" aria-label="Next slide">›</button>
+      <div class="slide-dots" aria-label="Choose a slide">
+        <button class="slide-dot active" type="button" aria-label="Show slide 1"></button>
+        <button class="slide-dot" type="button" aria-label="Show slide 2"></button>
+        <button class="slide-dot" type="button" aria-label="Show slide 3"></button>
+      </div>
     </section>
-
-    <section class="quick-strip"><div class="container quick-grid">
-      <div><i>✚</i><p><b>Urgent care</b><small>Help when time matters</small></p></div>
-      <div><i>⌕</i><p><b>Diagnostics</b><small>Clearer answers</small></p></div>
-      <div><i>♡</i><p><b>Specialist clinics</b><small>Expertise with empathy</small></p></div>
-      <div><i>⌂</i><p><b>Patient support</b><small>Guidance along the way</small></p></div>
-    </div></section>
+    <section class="feature-tiles" aria-label="Quick links">
+      <div class="container feature-grid">
+        <a class="feature-tile" href="#care"><span class="feature-icon">▣</span><span>LAB REPORTS</span></a>
+        <a class="feature-tile" href="#appointment"><span class="feature-icon">♧</span><span>ONLINE APPOINTMENT</span></a>
+        <a class="feature-tile" href="#care"><span class="feature-icon">✚</span><span>BONE MARROW TRANSPLANT</span></a>
+        <a class="feature-tile" href="#care"><span class="feature-icon">♥</span><span>LIVER TRANSPLANT</span></a>
+      </div>
+    </section>
 
     <section class="section" id="care"><div class="container">
       <div class="section-heading"><div><span class="eyebrow"><i></i> FIND THE RIGHT CARE</span><h2>Care for what<br><em>matters to you.</em></h2></div><p>Healthcare can feel like a lot to navigate. Start with the area you need and we'll help you find the right direction.</p></div>
