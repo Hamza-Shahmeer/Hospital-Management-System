@@ -63,3 +63,27 @@ form.addEventListener("submit", async (event) => {
     button.innerHTML = 'Send appointment request <span>→</span>';
   }
 });
+
+// Reference-inspired landing hero carousel
+const heroSlides = Array.from(document.querySelectorAll(".hero-slide"));
+const heroDots = Array.from(document.querySelectorAll(".slide-dot"));
+const previousSlide = document.querySelector(".slide-arrow.previous");
+const nextSlide = document.querySelector(".slide-arrow.next");
+let activeHeroSlide = 0;
+let heroTimer;
+function showHeroSlide(index) {
+  if (!heroSlides.length) return;
+  activeHeroSlide = (index + heroSlides.length) % heroSlides.length;
+  heroSlides.forEach((slide, i) => slide.classList.toggle("active", i === activeHeroSlide));
+  heroDots.forEach((dot, i) => dot.classList.toggle("active", i === activeHeroSlide));
+}
+function restartHeroTimer() {
+  if (heroTimer) clearInterval(heroTimer);
+  if (heroSlides.length > 1) heroTimer = setInterval(() => showHeroSlide(activeHeroSlide + 1), 5000);
+}
+if (heroSlides.length) {
+  previousSlide?.addEventListener("click", () => { showHeroSlide(activeHeroSlide - 1); restartHeroTimer(); });
+  nextSlide?.addEventListener("click", () => { showHeroSlide(activeHeroSlide + 1); restartHeroTimer(); });
+  heroDots.forEach((dot, i) => dot.addEventListener("click", () => { showHeroSlide(i); restartHeroTimer(); }));
+  restartHeroTimer();
+}
